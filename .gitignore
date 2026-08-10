@@ -1,0 +1,14 @@
+# Generated analysis outputs
+analysis_results/
+
+# MATLAB temporary and generated files
+*.asv
+*.m~
+*.autosave
+*.slxc
+*.mex*
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
